@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master the Art of Thinking | Premium Coaching</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f6ff',
+                            100: '#e0edff',
+                            500: '#3b82f6', // Primary Blue
+                            600: '#2563eb',
+                            900: '#1e3a8a', // Deep Navy
+                            950: '#172554',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 20px 40px -15px rgba(0,0,0,0.05)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #fdfdfd;
+            color: #334155;
+            /* Slate 700 */
+        }
+
+        /* Clean, professional reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-100 {
+            transition-delay: 100ms;
+        }
+
+        .delay-200 {
+            transition-delay: 200ms;
+        }
+
+        .delay-300 {
+            transition-delay: 300ms;
+        }
+
+        /* Subtle gradient text for headings */
+        .text-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Image mask for professional rounded cutouts */
+        .image-mask {
+            border-radius: 2rem 2rem 2rem 0.5rem;
+        }
+    </style>
+</head>
+
+<body class="antialiased overflow-x-hidden selection:bg-brand-500 selection:text-white">
+
+    <!-- Sticky Navigation -->
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-gray-100 py-3"
+        id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tight text-brand-950 flex items-center gap-2">
+                <svg class="w-8 h-8 text-brand-600" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+                MindForge
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold text-gray-600">
+                <a href="#philosophy" class="hover:text-brand-600 transition-colors">Our Philosophy</a>
+                <a href="#programs" class="hover:text-brand-600 transition-colors">The Curriculum</a>
+                <a href="#about" class="hover:text-brand-600 transition-colors">Meet the Coach</a>
+                <a href="#testimonials" class="hover:text-brand-600 transition-colors">Success Stories</a>
+            </div>
+            <a href="#contact"
+                class="hidden md:inline-flex items-center justify-center px-6 py-2.5 text-sm font-semibold text-white bg-brand-600 rounded-lg hover:bg-brand-900 transition-colors shadow-sm">
+                Book Trial Class
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-brand-50">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-[0.4]"
+            style="background-image: radial-gradient(#3b82f6 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+                <!-- Text Content -->
+                <div class="max-w-2xl">
+                    <div class="reveal">
+                        <span
+                            class="inline-block py-1 px-3 rounded-full bg-brand-100 text-brand-900 text-xs font-bold tracking-wider uppercase mb-6 border border-brand-200">
+                            Now Accepting New Students
+                        </span>
+                    </div>
+
+                    <h1
+                        class="text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-6 leading-[1.1] text-brand-950 reveal delay-100">
+                        Master the <br /> <span class="text-gradient">Art of Thinking.</span>
+                    </h1>
+
+                    <p class="text-lg md:text-xl text-gray-600 leading-relaxed mb-8 reveal delay-200">
+                        Education shouldn't just be about memorizing facts to pass an exam. It should be about building
+                        a resilient, adaptable mind. We teach students how to solve complex problems and innovate.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 reveal delay-300">
+                        <a href="#contact"
+                            class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white bg-brand-600 rounded-xl hover:bg-brand-900 transition-colors shadow-lg shadow-brand-500/30">
+                            Book Your Free Trial
+                        </a>
+                        <a href="#programs"
+                            class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-brand-900 bg-white border border-gray-200 rounded-xl hover:bg-gray-50 transition-colors shadow-sm">
+                            View Curriculum
+                        </a>
+                    </div>
+
+                    <div class="mt-10 flex items-center gap-4 reveal delay-300">
+                        <div class="flex -space-x-3">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover"
+                                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&h=100&q=80"
+                                alt="Student">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover"
+                                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&h=100&q=80"
+                                alt="Student">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover"
+                                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&h=100&q=80"
+                                alt="Student">
+                        </div>
+                        <p class="text-sm font-medium text-gray-600">Joined by <span
+                                class="font-bold text-brand-900">500+</span> ambitious students in Kothrud, Pune.</p>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="relative lg:ml-auto reveal delay-200">
+                    <div class="absolute inset-0 bg-brand-200 rounded-3xl translate-x-4 translate-y-4"></div>
+                    <img src="./hero_coaching_pune.png"
+                        alt="MindForge Kothrud - Cognitive Coaching for Chess, Math, and Science in Pune"
+                        class="relative z-10 w-full max-w-lg rounded-3xl shadow-xl object-cover h-[500px]">
+
+                    <!-- Floating Badge -->
+                    <div
+                        class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl z-20 flex items-center gap-4 animate-[bounce_4s_infinite]">
+                        <div class="w-12 h-12 bg-brand-100 rounded-full flex items-center justify-center text-2xl">⭐
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-950 text-lg">5.0 / 5.0</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide font-semibold">Average Parent Rating
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Banner -->
+    <div class="border-y border-gray-200 bg-white py-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <p class="text-center text-sm font-semibold text-gray-400 tracking-widest uppercase mb-6">Core Disciplines
+                Integrated into Our Coaching</p>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-70 grayscale">
+                <span class="text-xl font-bold text-gray-800 flex items-center gap-2">♟️ Advanced Chess</span>
+                <span class="text-xl font-bold text-gray-800 flex items-center gap-2">➗ Applied Mathematics</span>
+                <span class="text-xl font-bold text-gray-800 flex items-center gap-2">🔬 Practical Science</span>
+                <span class="text-xl font-bold text-gray-800 flex items-center gap-2">💡 Lateral Thinking</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="relative reveal">
+                    <!-- Image Grid -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="./philosophy_chess.png"
+                            alt="Strategic chess logic" class="rounded-2xl h-64 w-full object-cover shadow-md mt-8">
+                        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80"
+                            alt="Deep focused mathematical study" class="rounded-2xl h-80 w-full object-cover shadow-md">
+                    </div>
+                </div>
+
+                <div class="reveal delay-100">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-brand-950 leading-tight">We don’t just teach
+                        subjects. <br /><span class="font-serif italic text-brand-600 font-medium">We train
+                            minds.</span></h2>
+
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                        In today’s rapidly changing world, rote memorization is obsolete. The most valuable skill anyone
+                        can possess is the ability to think critically, analyze situations, and solve unfamiliar
+                        problems.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                        Our philosophy is built on a simple premise: a truly sharp mind requires a balance of logic,
+                        observation, and imagination. Whether your goal is to win tournaments, ace exams, or simply
+                        develop a smarter way to navigate life's challenges, you are in the right place.
+                    </p>
+
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-brand-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span class="text-gray-700 font-medium">Personalized 1-on-1 and small group sessions.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-brand-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span class="text-gray-700 font-medium">Focus on first-principles understanding, not
+                                memorization.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-brand-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span class="text-gray-700 font-medium">Developing long-term cognitive resilience.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pillars / Programs Section -->
+    <section id="programs" class="py-24 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-600 font-bold tracking-widest uppercase text-sm mb-3 block">The
+                    Curriculum</span>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-brand-950">The Four Pillars of Thought</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">Interconnected disciplines designed to build a
+                    complete, unstoppable thinker.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Chess -->
+                <div
+                    class="bg-white rounded-2xl p-8 border border-gray-100 shadow-soft reveal hover:shadow-xl transition-shadow relative overflow-hidden group">
+                    <div
+                        class="absolute top-0 left-0 w-full h-1 bg-brand-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300">
+                    </div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div
+                            class="w-14 h-14 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-3xl border border-brand-100">
+                            ♟️</div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-brand-950">Chess</h3>
+                            <p class="text-sm font-semibold text-gray-500 uppercase tracking-wide">The Gymnasium of the
+                                Mind</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Chess is much more than a game—it is an exercise in foresight, patience, and high-stakes
+                        decision-making. We take students from their very first moves to advanced tournament-level play.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600 font-medium">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            Strategic Mastery & Long-term Planning</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            Tactical Precision & Calculation</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            Cognitive Resilience under Pressure</li>
+                    </ul>
+                </div>
+
+                <!-- Mathematics -->
+                <div
+                    class="bg-white rounded-2xl p-8 border border-gray-100 shadow-soft reveal delay-100 hover:shadow-xl transition-shadow relative overflow-hidden group">
+                    <div
+                        class="absolute top-0 left-0 w-full h-1 bg-brand-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300">
+                    </div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div
+                            class="w-14 h-14 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-3xl border border-brand-100">
+                            ➗</div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-brand-950">Mathematics</h3>
+                            <p class="text-sm font-semibold text-gray-500 uppercase tracking-wide">The Language of Logic
+                            </p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Math is often taught as a series of tedious rules to memorize. We teach it as a beautiful,
+                        logical puzzle. Our goal is to replace "math anxiety" with true "math intuition."
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600 font-medium">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            CBSE, ICSE & Competitive Olympiad Math</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            First-Principles Problem Solving</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            Breaking down overwhelming challenges</li>
+                    </ul>
+                </div>
+
+                <!-- Science -->
+                <div
+                    class="bg-white rounded-2xl p-8 border border-gray-100 shadow-soft reveal hover:shadow-xl transition-shadow relative overflow-hidden group">
+                    <div
+                        class="absolute top-0 left-0 w-full h-1 bg-brand-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300">
+                    </div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div
+                            class="w-14 h-14 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-3xl border border-brand-100">
+                            🔬</div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-brand-950">Science</h3>
+                            <p class="text-sm font-semibold text-gray-500 uppercase tracking-wide">Cultivating Deep
+                                Curiosity</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        True science isn't found in a textbook; it’s an active process of questioning the world around
+                        us. We cover Physics, Chemistry, and General Science through the lens of genuine understanding.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600 font-medium">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            Conceptual Clarity over Rote Learning</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            Foundation for IIT-JEE/NEET & Olympiads</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            Applying the Scientific Method</li>
+                    </ul>
+                </div>
+
+                <!-- Creativity -->
+                <div
+                    class="bg-white rounded-2xl p-8 border border-gray-100 shadow-soft reveal delay-100 hover:shadow-xl transition-shadow relative overflow-hidden group">
+                    <div
+                        class="absolute top-0 left-0 w-full h-1 bg-brand-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300">
+                    </div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div
+                            class="w-14 h-14 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-3xl border border-brand-100">
+                            💡</div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-brand-950">Creativity</h3>
+                            <p class="text-sm font-semibold text-gray-500 uppercase tracking-wide">The Innovation Engine
+                            </p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Logic alone only takes you so far. Creativity is the bridge between raw knowledge and real-world
+                        application. We prove creativity isn't just for artists, but for scientists and strategists too.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600 font-medium">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            Lateral Thinking Exercises</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            Structured Brainstorming & Ideation</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
+                            Overcoming Mental Blocks</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-brand-950 text-white relative overflow-hidden">
+        <!-- Background accents -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-800 rounded-full blur-[100px] opacity-50"></div>
+            <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-brand-600 rounded-full blur-[100px] opacity-30"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <div class="lg:col-span-5 reveal">
+                    <div class="relative inline-block w-full">
+                        <div class="absolute inset-0 bg-brand-500 rounded-2xl translate-x-4 translate-y-4"></div>
+                        <div class="relative z-10 rounded-2xl shadow-2xl border-4 border-brand-950 w-full bg-brand-900/60 h-[500px] flex items-center justify-center backdrop-blur-sm">
+                            <span class="text-sm font-semibold tracking-wider text-brand-300/40 uppercase">Image Placeholder</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 lg:pl-10 reveal delay-100">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6">Meet Your Coach.</h2>
+                    <p class="text-xl text-brand-200 mb-8 font-serif italic">"My true passion is identifying how a
+                        student naturally thinks, and tailoring my coaching to turn weaknesses into superpowers."</p>
+
+                    <div class="space-y-6 text-gray-300 leading-relaxed">
+                        <p>
+                            I’ve spent the last 10 years exploring how the human mind learns, adapts, and excels. My
+                            background spans competitive chess and rigorous academics in STEM, but my focus has always
+                            been on the art of teaching.
+                        </p>
+                        <p>
+                            <strong>Why these four subjects?</strong> Over years of coaching, I noticed a fascinating
+                            pattern. Students who excelled at chess often found mathematical logic much easier to grasp.
+                            Students who understood the scientific method were naturally better at analyzing chess
+                            positions. And the students who truly stood out were the ones who applied
+                            <em>creativity</em> to all of the above.
+                        </p>
+                        <p>
+                            These disciplines are interconnected tools. My approach is highly personalized—I do not use
+                            cookie-cutter lesson plans. I build complete, unstoppable thinkers.
+                        </p>
+                    </div>
+
+                    <div class="mt-10">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Signature-Sample.svg"
+                            alt="Signature" class="h-12 opacity-80 invert">
+                        <p class="mt-2 font-bold text-white">Aditya Deshmukh</p>
+                        <p class="text-sm text-brand-300">Lead Educator & Chess Master</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-600 font-bold tracking-widest uppercase text-sm mb-3 block">Success
+                    Stories</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-brand-950">Real Results from Real Students</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div
+                    class="bg-gray-50 p-8 rounded-2xl border border-gray-100 reveal hover:-translate-y-1 transition-transform">
+                    <div class="flex text-yellow-400 mb-4 text-lg">★★★★★</div>
+                    <p class="text-gray-600 mb-8 italic">"My son used to dread math homework. Within a few months of
+                        working together, not only did his grades improve, but he actually started treating math
+                        problems like puzzles. The chess lessons also drastically improved his focus."</p>
+                    <div class="flex items-center gap-4 mt-auto border-t border-gray-200 pt-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center font-bold">
+                            PS</div>
+                        <div>
+                            <p class="font-bold text-brand-950 text-sm">Priya S.</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide">Parent of 8th Grader</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div
+                    class="bg-gray-50 p-8 rounded-2xl border border-gray-100 reveal delay-100 hover:-translate-y-1 transition-transform">
+                    <div class="flex text-yellow-400 mb-4 text-lg">★★★★★</div>
+                    <p class="text-gray-600 mb-8 italic">"I came in just wanting to improve my chess rating, but the way
+                        calculation and strategy were taught completely changed how I approach my university science
+                        courses. It's a brilliant, connected way of learning."</p>
+                    <div class="flex items-center gap-4 mt-auto border-t border-gray-200 pt-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center font-bold">
+                            AM</div>
+                        <div>
+                            <p class="font-bold text-brand-950 text-sm">Arjun M.</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide">University Student</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div
+                    class="bg-gray-50 p-8 rounded-2xl border border-gray-100 reveal delay-200 hover:-translate-y-1 transition-transform">
+                    <div class="flex text-yellow-400 mb-4 text-lg">★★★★★</div>
+                    <p class="text-gray-600 mb-8 italic">"The creativity exercises were a game-changer for my daughter.
+                        She used to freeze up when a problem didn't look exactly like the textbook example. Now, she
+                        pauses, thinks laterally, and figures it out on her own."</p>
+                    <div class="flex items-center gap-4 mt-auto border-t border-gray-200 pt-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center font-bold">
+                            RK</div>
+                        <div>
+                            <p class="font-bold text-brand-950 text-sm">Rajesh & Smita K.</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide">Parents of High Schooler</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section id="contact" class="py-24 bg-brand-50 border-t border-brand-100 relative overflow-hidden">
+        <!-- Decorative Circle -->
+        <div
+            class="absolute -right-40 -top-40 w-96 h-96 bg-brand-200 rounded-full mix-blend-multiply opacity-50 blur-3xl">
+        </div>
+        <div
+            class="absolute -left-40 -bottom-40 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply opacity-50 blur-3xl">
+        </div>
+
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center relative z-10 reveal">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 text-brand-950">Ready to Start Thinking Differently?</h2>
+            <p class="text-xl text-gray-600 mb-12 max-w-2xl mx-auto">
+                Join Pune's premier cognitive coaching program. Get in touch to schedule your trial class and assessment
+                at our Kothrud center or online.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12">
+                <a href="tel:+919876543210"
+                    class="flex flex-col items-center p-8 rounded-2xl bg-white border border-gray-200 hover:border-brand-500 hover:shadow-lg transition-all group">
+                    <div
+                        class="w-12 h-12 bg-brand-50 text-brand-600 rounded-full flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        📞</div>
+                    <span class="font-bold text-brand-950 mb-1">Call Us</span>
+                    <span class="text-sm text-gray-500">+91 98765 43210</span>
+                </a>
+                <a href="mailto:hello@mindforgepune.in"
+                    class="flex flex-col items-center p-8 rounded-2xl bg-white border border-gray-200 hover:border-brand-500 hover:shadow-lg transition-all group">
+                    <div
+                        class="w-12 h-12 bg-brand-50 text-brand-600 rounded-full flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        ✉️</div>
+                    <span class="font-bold text-brand-950 mb-1">Email Us</span>
+                    <span class="text-sm text-gray-500">coach@mindforgepune.in</span>
+                </a>
+                <a href="#"
+                    class="flex flex-col items-center p-8 rounded-2xl bg-white border border-gray-200 hover:border-[#25D366] hover:shadow-lg transition-all group">
+                    <div
+                        class="w-12 h-12 bg-green-50 text-[#25D366] rounded-full flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        💬</div>
+                    <span class="font-bold text-brand-950 mb-1">WhatsApp</span>
+                    <span class="text-sm text-gray-500">Message Directly</span>
+                </a>
+            </div>
+
+            <p class="text-sm font-semibold tracking-widest uppercase text-gray-400">Located in Kothrud, Pune |
+                Online Sessions Available</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-xl font-bold tracking-tight text-brand-950 flex items-center gap-2">
+                <svg class="w-6 h-6 text-brand-600" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+                MindForge Pune
+            </div>
+            <p class="text-sm text-gray-500">© 2026 MindForge Coaching Pune. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- Clean Scroll Reveal Animation Logic ---
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach((el) => {
+            observer.observe(el);
+        });
+
+        // --- Navbar Shadow Effect on Scroll ---
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                navbar.classList.add('shadow-sm');
+                navbar.classList.remove('py-3');
+                navbar.classList.add('py-2');
+            } else {
+                navbar.classList.remove('shadow-sm');
+                navbar.classList.remove('py-2');
+                navbar.classList.add('py-3');
+            }
+        });
+    </script>
+</body>
+
+</html>
