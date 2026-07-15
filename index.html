@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn to Think | Elevating Minds in Pune</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                    },
+                    colors: {
+                        apple: {
+                            gray: '#F5F5F7',
+                            dark: '#1D1D1F',
+                            blue: '#2997FF',
+                            text: '#86868B'
+                        }
+                    },
+                    letterSpacing: {
+                        tighter: '-.04em',
+                        tight: '-.02em',
+                    },
+                    boxShadow: {
+                        'apple': '0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03)',
+                        'apple-hover': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F5F5F7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Apple-style Glass Nav */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        /* Cinematic Hero Text Gradient */
+        .hero-gradient {
+            background: linear-gradient(135deg, #1D1D1F 0%, #434345 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Fluid Apple-like Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px) scale(0.98);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        /* Hide scrollbar for bento box if it overflows on tiny screens */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-apple-dark selection:bg-apple-blue selection:text-white">
+
+    <!-- Premium Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-14 text-xs font-medium tracking-wide">
+                <div class="flex items-center">
+                    <a href="#" class="text-apple-dark hover:text-black transition-colors font-semibold text-sm">
+                        Learn to Think
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-10 text-apple-text">
+                    <a href="#curriculum" class="hover:text-apple-dark transition-colors">Curriculum</a>
+                    <a href="#philosophy" class="hover:text-apple-dark transition-colors">Philosophy</a>
+                    <a href="#impact" class="hover:text-apple-dark transition-colors">Impact</a>
+                    <a href="#contact" class="hover:text-apple-dark transition-colors">Pune Studio</a>
+                    <a href="#contact"
+                        class="px-4 py-1.5 bg-apple-dark text-white rounded-full hover:bg-black transition-colors shadow-sm">
+                        Book Trial
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Icon -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-apple-dark focus:outline-none">
+                        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white/95 backdrop-blur-xl border-t border-gray-100 absolute w-full h-screen">
+            <div class="px-6 pt-8 pb-6 space-y-6 text-2xl font-semibold tracking-tight">
+                <a href="#curriculum" class="block text-apple-dark hover:text-apple-blue">Curriculum</a>
+                <a href="#philosophy" class="block text-apple-dark hover:text-apple-blue">Philosophy</a>
+                <a href="#impact" class="block text-apple-dark hover:text-apple-blue">Impact</a>
+                <a href="#contact" class="block text-apple-dark hover:text-apple-blue">Pune Studio</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+        class="relative pt-24 pb-20 lg:py-0 overflow-hidden bg-apple-gray flex flex-col justify-center lg:h-screen lg:min-h-[750px]">
+        <!-- Subtle Grid Background -->
+        <div
+            class="absolute inset-0 bg-[linear-gradient(to_right,#80808006_1px,transparent_1px),linear-gradient(to_bottom,#80808006_1px,transparent_1px)] bg-[size:14px_24px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]">
+        </div>
+        <!-- Ambient Glowing Tint -->
+        <div
+            class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-apple-blue/[0.03] rounded-full blur-[80px] pointer-events-none">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 reveal w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+                <!-- Left Column (Content & CTAs) -->
+                <div class="lg:col-span-7 flex flex-col items-start text-left">
+                    <div
+                        class="inline-flex items-center gap-1.5 px-3 py-1 bg-white border border-black/5 rounded-full shadow-apple text-xs font-semibold mb-5 text-apple-dark">
+                        <span class="w-1.5 h-1.5 rounded-full bg-apple-blue animate-pulse"></span>
+                        Pune Cognitive Studio
+                    </div>
+
+                    <h1 class="text-5xl sm:text-6xl lg:text-[5.5rem] font-black tracking-tighter leading-[0.98] mb-6">
+                        <span class="text-apple-text block mb-1">Building the</span>
+                        <span class="text-apple-dark">architecture of the mind.</span>
+                    </h1>
+
+                    <p
+                        class="text-lg lg:text-xl text-apple-text font-medium leading-relaxed tracking-tight max-w-xl mb-8">
+                        We train students in first-principles reasoning, calculation speed, and strategic calculation
+                        through a rigorous fusion of <span class="text-apple-dark font-semibold">Chess, Mathematics,
+                            Science, and Creativity</span>.
+                    </p>
+
+                    <!-- CTA Actions (Apple-style Blue Pill and Chevron Link) -->
+                    <div class="flex items-center gap-6 mb-8">
+                        <a href="#contact"
+                            class="px-6 py-2.5 bg-apple-blue text-white text-sm font-semibold rounded-full hover:bg-[#0077ED] transition-colors shadow-sm">
+                            Book a Trial Class
+                        </a>
+                        <a href="#curriculum"
+                            class="text-apple-blue text-sm font-semibold hover:underline flex items-center gap-1">
+                            Explore Curriculum
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Trust Pillars -->
+                    <div
+                        class="flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-black/5 pt-6 w-full max-w-xl text-xs text-apple-text font-medium">
+                        <span class="flex items-center gap-1.5">
+                            <svg class="w-3.5 h-3.5 text-apple-blue" fill="none" stroke="currentColor"
+                                stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            In-Person Pune Studio
+                        </span>
+                        <span class="flex items-center gap-1.5">
+                            <svg class="w-3.5 h-3.5 text-apple-blue" fill="none" stroke="currentColor"
+                                stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Elite 1-on-1 Mentorship
+                        </span>
+                        <span class="flex items-center gap-1.5">
+                            <svg class="w-3.5 h-3.5 text-apple-blue" fill="none" stroke="currentColor"
+                                stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Strategy & Calculation Focus
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Right Column (Layered Visuals) -->
+                <div class="lg:col-span-5 relative mt-8 lg:mt-0">
+                    <!-- Floating Card 1 (Chess) -->
+                    <div
+                        class="absolute -left-6 top-8 bg-white border border-black/5 shadow-apple rounded-xl p-3 flex items-center gap-2.5 z-20 pointer-events-none">
+                        <span class="w-2.5 h-2.5 rounded-full bg-apple-blue"></span>
+                        <div>
+                            <p class="text-[9px] uppercase tracking-wider text-apple-text font-bold">Chess</p>
+                            <p class="text-xs font-bold text-apple-dark">Strategic Foresight</p>
+                        </div>
+                    </div>
+
+                    <!-- Floating Card 2 (Math) -->
+                    <div
+                        class="absolute -right-4 bottom-14 bg-white border border-black/5 shadow-apple rounded-xl p-3 flex items-center gap-2.5 z-20 pointer-events-none">
+                        <span class="w-2.5 h-2.5 rounded-full bg-apple-blue"></span>
+                        <div>
+                            <p class="text-[9px] uppercase tracking-wider text-apple-text font-bold">Math</p>
+                            <p class="text-xs font-bold text-apple-dark">First-Principles Logic</p>
+                        </div>
+                    </div>
+
+                    <!-- Live Indicator -->
+                    <div
+                        class="absolute -right-2 top-4 bg-white/85 backdrop-blur-md border border-black/5 shadow-apple rounded-full px-3 py-1 flex items-center gap-1.5 z-20">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span class="text-[9px] font-extrabold text-apple-dark uppercase tracking-wider">Pune
+                            Studio</span>
+                    </div>
+
+                    <!-- Main Image Container (macOS Card Mockup style) -->
+                    <div
+                        class="relative w-full aspect-[4/3] lg:h-[450px] rounded-[2.5rem] overflow-hidden border border-black/5 bg-white shadow-apple p-4 group">
+                        <div
+                            class="relative w-full h-full rounded-[1.8rem] overflow-hidden bg-apple-gray flex items-center justify-center">
+                            <img src="https://images.unsplash.com/photo-1611195974226-a6a9be9dd763?auto=format&fit=crop&w=800&q=80"
+                                alt="Strategic Chess Focus"
+                                class="w-full h-full object-cover mix-blend-multiply opacity-95 transition-transform duration-[2s] group-hover:scale-103">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent">
+                            </div>
+
+                            <!-- Apple-style corner metadata overlay -->
+                            <div class="absolute bottom-6 left-6 text-white z-10">
+                                <p class="text-[10px] font-bold uppercase tracking-wider text-white/70">Strategic Depth
+                                </p>
+                                <p class="text-base font-extrabold tracking-tight">Strategy is calculated foresight.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- The Bento Box Curriculum Section -->
+    <section id="curriculum" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-4xl md:text-6xl font-bold tracking-tighter text-apple-dark mb-4">Four
+                    Disciplines.<br>One Brilliant Mind.</h2>
+            </div>
+
+            <!-- Bento Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-6 max-w-6xl mx-auto">
+
+                <!-- Chess (Large card) -->
+                <div
+                    class="md:col-span-2 bg-[#1D1D1F] rounded-[2rem] p-10 md:p-14 text-white relative overflow-hidden reveal group hover:shadow-apple-hover transition-all duration-500">
+                    <!-- Subtle ambient glow in card -->
+                    <div
+                        class="absolute -right-20 -bottom-20 w-80 h-80 bg-apple-blue/10 rounded-full blur-3xl pointer-events-none transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <!-- Chess piece image blending with the card's dark background -->
+                    <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=800&q=80"
+                        alt="Chess Strategic Depth"
+                        class="absolute right-0 bottom-0 w-full md:w-1/2 h-48 md:h-full object-cover mix-blend-luminosity opacity-15 md:opacity-20 pointer-events-none transition-transform duration-700 group-hover:scale-105">
+                    <div class="relative z-10">
+                        <h3 class="text-3xl md:text-5xl font-bold tracking-tight mb-4">Chess.</h3>
+                        <p class="text-gray-400 text-lg md:text-xl max-w-md mb-8">Strategic foresight, tactical
+                            precision,
+                            and deep calculation. From absolute beginners to tournament-ready champions.</p>
+                        <ul class="space-y-2 text-gray-300 font-medium">
+                            <li>+ Pattern Recognition</li>
+                            <li>+ Positional Creativity</li>
+                            <li>+ Competitive Prep</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Mathematics (Tall card) -->
+                <div class="md:row-span-2 bg-gradient-to-b from-blue-50 to-white border border-gray-100 rounded-[2rem] p-10 md:p-14 relative overflow-hidden reveal group hover:shadow-apple-hover transition-all duration-500"
+                    style="transition-delay: 100ms;">
+                    <!-- Geometric lines background image -->
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80"
+                        alt="Mathematical Geometry"
+                        class="absolute inset-0 w-full h-full object-cover opacity-[0.06] group-hover:scale-105 transition-transform duration-700 pointer-events-none mix-blend-multiply">
+                    <div class="relative z-10">
+                        <h3 class="text-3xl md:text-5xl font-bold tracking-tight text-apple-dark mb-4">Math.</h3>
+                        <p class="text-apple-text text-lg md:text-xl mb-12">Pure logical reasoning. We strip away the
+                            fear
+                            of numbers and reveal the beautiful, underlying structures of problem-solving.</p>
+                    </div>
+
+                    <div class="absolute bottom-10 left-10 right-10">
+                        <div
+                            class="w-full h-32 bg-white/50 backdrop-blur-md rounded-xl border border-white/60 p-6 shadow-sm flex items-center justify-center group-hover:-translate-y-2 transition-transform duration-500">
+                            <span class="text-4xl font-black text-apple-blue opacity-50">∑(x)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Science (Standard card) -->
+                <div class="bg-gradient-to-br from-amber-50 to-orange-50 border border-orange-100/50 rounded-[2rem] p-10 relative overflow-hidden reveal group hover:shadow-apple-hover transition-all duration-500"
+                    style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=600&q=80"
+                        alt="Science Prism"
+                        class="absolute right-0 bottom-0 w-1/3 h-full object-cover opacity-10 pointer-events-none mix-blend-multiply transition-transform duration-700 group-hover:scale-105">
+                    <div class="relative z-10">
+                        <h3 class="text-3xl md:text-4xl font-bold tracking-tight text-apple-dark mb-3">Science.</h3>
+                        <p class="text-apple-text text-lg">Beyond rote learning. Deep conceptual understanding of
+                            Physics
+                            and Chemistry based on the scientific method and empirical reality.</p>
+                    </div>
+                </div>
+
+                <!-- Creativity (Standard card) -->
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 border border-purple-100/50 rounded-[2rem] p-10 relative overflow-hidden reveal group hover:shadow-apple-hover transition-all duration-500"
+                    style="transition-delay: 300ms;">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80"
+                        alt="Creativity Abstract"
+                        class="absolute right-0 bottom-0 w-1/3 h-full object-cover opacity-10 pointer-events-none mix-blend-multiply transition-transform duration-700 group-hover:scale-105">
+                    <div class="relative z-10">
+                        <h3 class="text-3xl md:text-4xl font-bold tracking-tight text-apple-dark mb-3">Creativity.</h3>
+                        <p class="text-apple-text text-lg">Lateral thinking and innovation. Structured brainstorming
+                            techniques to find novel solutions to seemingly impossible problems.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- The Strategy Gap (Agitate the Problem) -->
+    <section class="py-24 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16 reveal">
+                <span class="text-apple-blue font-semibold tracking-widest uppercase text-xs mb-3 block">The
+                    Contrast</span>
+                <h2 class="text-4xl md:text-5xl font-bold tracking-tighter text-apple-dark">Why standard teaching leaves
+                    kids behind.</h2>
+                <p class="mt-4 text-lg text-apple-text font-medium">Traditional coaching optimizes for test patterns. We
+                    optimize for intelligence.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto reveal">
+                <!-- Standard Model -->
+                <div class="bg-apple-gray rounded-[2rem] p-10 border border-black/5 flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="inline-flex items-center gap-1.5 px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-semibold mb-6 text-apple-text">
+                            <span class="w-1.5 h-1.5 rounded-full bg-red-400"></span>
+                            The Traditional Model
+                        </div>
+                        <h3 class="text-2xl font-bold tracking-tight text-apple-dark mb-6">Memorize & Repeat</h3>
+                        <ul class="space-y-4 text-apple-text font-medium text-sm">
+                            <li class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold">✕</span>
+                                Rote Formulaic Learning (Struggles when question phrasing changes)
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold">✕</span>
+                                Siloed Subjects (Math is taught in a bubble, separated from real-world logic)
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold">✕</span>
+                                Exam-Centric Rushing (High panic, minimal long-term concept retention)
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-red-500 font-bold">✕</span>
+                                Passive Consumption (Classrooms where children listen rather than construct)
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-8 border-t border-black/5 pt-6 text-xs font-semibold text-apple-text">
+                        Result: High exam anxiety, poor adaptation to complex unseen challenges.
+                    </div>
+                </div>
+
+                <!-- Cognitive Model -->
+                <div
+                    class="bg-white border border-apple-blue/20 shadow-apple rounded-[2rem] p-10 flex flex-col justify-between relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-24 h-24 bg-apple-blue/5 rounded-full blur-xl pointer-events-none">
+                    </div>
+                    <div>
+                        <div
+                            class="inline-flex items-center gap-1.5 px-3 py-1 bg-apple-blue/5 border border-apple-blue/20 rounded-full text-xs font-semibold mb-6 text-apple-blue">
+                            <span class="w-1.5 h-1.5 rounded-full bg-apple-blue"></span>
+                            The Cognitive Studio
+                        </div>
+                        <h3 class="text-2xl font-bold tracking-tight text-apple-dark mb-6">Deconstruct & Solve</h3>
+                        <ul class="space-y-4 text-apple-text font-medium text-sm">
+                            <li class="flex items-start gap-3">
+                                <span class="text-apple-blue font-bold">✓</span>
+                                First-Principles Logic (Understanding the "Why" to solve anything)
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-apple-blue font-bold">✓</span>
+                                Cross-Discipline Synthesis (Using chess patterns to master math calculation)
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-apple-blue font-bold">✓</span>
+                                Strategic Foresight & Calm (Learning to think 5 steps ahead under time pressure)
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-apple-blue font-bold">✓</span>
+                                Active Problem-Solving (Children driving calculations and experimenting)
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-8 border-t border-black/5 pt-6 text-xs font-bold text-apple-blue">
+                        Result: High mental resilience, deep interest, exceptional problem-solving speed.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy" class="py-32 bg-apple-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+
+                <div class="reveal">
+                    <h2 class="text-4xl md:text-6xl font-bold tracking-tighter text-apple-dark mb-8 leading-tight">
+                        Education in the <br>
+                        <span class="text-apple-blue">Oxford of the East.</span>
+                    </h2>
+
+                    <div class="space-y-8 text-apple-text text-xl font-medium tracking-tight">
+                        <p>
+                            Pune has always been a city of intellect. But traditional schooling often places knowledge
+                            in isolated boxes. Real-world brilliance requires synthesis.
+                        </p>
+                        <p>
+                            Our philosophy is simple: <strong class="text-apple-dark">Teach how to think, not what to
+                                think.</strong>
+                        </p>
+                        <div class="pt-4 border-t border-gray-200">
+                            <p class="text-lg">
+                                By combining the structured logic of Math and Science with the strategic depth of Chess
+                                and the unbounded nature of Creativity, we build cognitive frameworks that last a
+                                lifetime.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative reveal" style="transition-delay: 200ms;">
+                    <!-- Elegant visual with chess/math/concept elements -->
+                    <div class="relative aspect-square max-w-md mx-auto">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-tr from-apple-blue to-purple-400 rounded-full blur-3xl opacity-30 animate-pulse">
+                        </div>
+                        <div
+                            class="relative w-full h-full rounded-[2.5rem] overflow-hidden shadow-2xl border border-white/40">
+                            <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=800&q=80"
+                                alt="Philosophy of Thought" class="w-full h-full object-cover">
+                            <!-- Overlay elements -->
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-apple-dark via-transparent to-transparent opacity-85">
+                            </div>
+                            <div class="absolute bottom-8 left-8 right-8 text-white">
+                                <span
+                                    class="px-3 py-1 bg-white/10 backdrop-blur-md rounded-full text-xs font-semibold tracking-wider uppercase border border-white/20">Active
+                                    Learning</span>
+                                <p class="mt-3 text-lg font-medium text-gray-200">"Cognitive growth occurs when
+                                    strategic thinking meets unstructured curiosity."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Cognitive Profiler -->
+    <section class="py-24 bg-apple-gray border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16 reveal">
+                <span class="text-apple-blue font-semibold tracking-widest uppercase text-xs mb-3 block">Diagnostic
+                    Tool</span>
+                <h2 class="text-4xl md:text-5xl font-bold tracking-tighter text-apple-dark">Map your child's cognitive
+                    profile.</h2>
+                <p class="mt-4 text-lg text-apple-text font-medium">Answer 3 simple questions to discover recommended
+                    strategic learning pathways.</p>
+            </div>
+
+            <!-- Quiz Card Container -->
+            <div
+                class="max-w-3xl mx-auto bg-white border border-black/5 shadow-apple rounded-[2.5rem] p-8 md:p-12 relative overflow-hidden reveal">
+                <div class="absolute top-0 left-0 w-full h-1.5 bg-gray-100">
+                    <div id="profiler-progress" class="h-full bg-apple-blue transition-all duration-500"
+                        style="width: 33.3%;"></div>
+                </div>
+
+                <!-- Step 1 -->
+                <div id="step-1" class="profiler-step space-y-6">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-apple-blue uppercase tracking-widest">Question 1 of 3</span>
+                        <span class="text-xs font-semibold text-apple-text">Core Learning Habit</span>
+                    </div>
+                    <h3 class="text-2xl font-bold tracking-tight text-apple-dark">When facing an unfamiliar mathematical
+                        or logical problem, your child typically...</h3>
+                    <div class="grid grid-cols-1 gap-4 pt-4">
+                        <button onclick="selectProfileOption(1, 'A')"
+                            class="w-full text-left p-5 rounded-2xl border border-black/5 hover:border-apple-blue/50 hover:bg-apple-blue/[0.01] transition-all font-medium text-apple-text flex items-start gap-4">
+                            <span
+                                class="w-6 h-6 rounded-full bg-apple-gray flex items-center justify-center text-xs font-bold text-apple-dark shrink-0">A</span>
+                            <span>Tries to recall a memorized formula, getting stuck if the wording is slightly
+                                different.</span>
+                        </button>
+                        <button onclick="selectProfileOption(1, 'B')"
+                            class="w-full text-left p-5 rounded-2xl border border-black/5 hover:border-apple-blue/50 hover:bg-apple-blue/[0.01] transition-all font-medium text-apple-text flex items-start gap-4">
+                            <span
+                                class="w-6 h-6 rounded-full bg-apple-gray flex items-center justify-center text-xs font-bold text-apple-dark shrink-0">B</span>
+                            <span>Gets discouraged easily, stating they haven't been taught this specific topic
+                                yet.</span>
+                        </button>
+                        <button onclick="selectProfileOption(1, 'C')"
+                            class="w-full text-left p-5 rounded-2xl border border-black/5 hover:border-apple-blue/50 hover:bg-apple-blue/[0.01] transition-all font-medium text-apple-text flex items-start gap-4">
+                            <span
+                                class="w-6 h-6 rounded-full bg-apple-gray flex items-center justify-center text-xs font-bold text-apple-dark shrink-0">C</span>
+                            <span>Attempts to deconstruct the problem down to basic facts to work out a custom
+                                solution.</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div id="step-2" class="profiler-step hidden space-y-6">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-apple-blue uppercase tracking-widest">Question 2 of 3</span>
+                        <span class="text-xs font-semibold text-apple-text">Pressure Dynamics</span>
+                    </div>
+                    <h3 class="text-2xl font-bold tracking-tight text-apple-dark">Under time constraints or competitive
+                        pressure (e.g., during tests or games)...</h3>
+                    <div class="grid grid-cols-1 gap-4 pt-4">
+                        <button onclick="selectProfileOption(2, 'A')"
+                            class="w-full text-left p-5 rounded-2xl border border-black/5 hover:border-apple-blue/50 hover:bg-apple-blue/[0.01] transition-all font-medium text-apple-text flex items-start gap-4">
+                            <span
+                                class="w-6 h-6 rounded-full bg-apple-gray flex items-center justify-center text-xs font-bold text-apple-dark shrink-0">A</span>
+                            <span>Hurries through calculations and makes silly or easily avoidable errors.</span>
+                        </button>
+                        <button onclick="selectProfileOption(2, 'B')"
+                            class="w-full text-left p-5 rounded-2xl border border-black/5 hover:border-apple-blue/50 hover:bg-apple-blue/[0.01] transition-all font-medium text-apple-text flex items-start gap-4">
+                            <span
+                                class="w-6 h-6 rounded-full bg-apple-gray flex items-center justify-center text-xs font-bold text-apple-dark shrink-0">B</span>
+                            <span>Freezes up, spending too much time overthinking a single step and running out of
+                                time.</span>
+                        </button>
+                        <button onclick="selectProfileOption(2, 'C')"
+                            class="w-full text-left p-5 rounded-2xl border border-black/5 hover:border-apple-blue/50 hover:bg-apple-blue/[0.01] transition-all font-medium text-apple-text flex items-start gap-4">
+                            <span
+                                class="w-6 h-6 rounded-full bg-apple-gray flex items-center justify-center text-xs font-bold text-apple-dark shrink-0">C</span>
+                            <span>Maintains a calm pace, allocating time strategically to solve key parts first.</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div id="step-3" class="profiler-step hidden space-y-6">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-apple-blue uppercase tracking-widest">Question 3 of 3</span>
+                        <span class="text-xs font-semibold text-apple-text">Strategic Calculation</span>
+                    </div>
+                    <h3 class="text-2xl font-bold tracking-tight text-apple-dark">When playing chess, strategy games, or
+                        solving multi-layered puzzles, they tend to...</h3>
+                    <div class="grid grid-cols-1 gap-4 pt-4">
+                        <button onclick="selectProfileOption(3, 'A')"
+                            class="w-full text-left p-5 rounded-2xl border border-black/5 hover:border-apple-blue/50 hover:bg-apple-blue/[0.01] transition-all font-medium text-apple-text flex items-start gap-4">
+                            <span
+                                class="w-6 h-6 rounded-full bg-apple-gray flex items-center justify-center text-xs font-bold text-apple-dark shrink-0">A</span>
+                            <span>Look only 1-2 moves ahead, focusing primarily on immediate threat responses.</span>
+                        </button>
+                        <button onclick="selectProfileOption(3, 'B')"
+                            class="w-full text-left p-5 rounded-2xl border border-black/5 hover:border-apple-blue/50 hover:bg-apple-blue/[0.01] transition-all font-medium text-apple-text flex items-start gap-4">
+                            <span
+                                class="w-6 h-6 rounded-full bg-apple-gray flex items-center justify-center text-xs font-bold text-apple-dark shrink-0">B</span>
+                            <span>Play instinctively without active step-by-step logic, relying on intuition.</span>
+                        </button>
+                        <button onclick="selectProfileOption(3, 'C')"
+                            class="w-full text-left p-5 rounded-2xl border border-black/5 hover:border-apple-blue/50 hover:bg-apple-blue/[0.01] transition-all font-medium text-apple-text flex items-start gap-4">
+                            <span
+                                class="w-6 h-6 rounded-full bg-apple-gray flex items-center justify-center text-xs font-bold text-apple-dark shrink-0">C</span>
+                            <span>Visualize several branches of future possibilities before selecting a move
+                                path.</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Result Step -->
+                <div id="step-result" class="profiler-step hidden space-y-6">
+                    <div
+                        class="inline-flex items-center gap-1.5 px-3 py-1 bg-apple-blue/5 border border-apple-blue/20 rounded-full text-xs font-semibold text-apple-blue">
+                        <span class="w-1.5 h-1.5 rounded-full bg-apple-blue animate-pulse"></span>
+                        Profile Generated Successfully
+                    </div>
+                    <h3 class="text-3xl font-black tracking-tighter text-apple-dark">Your Cognitive Assessment Result:
+                    </h3>
+
+                    <div class="bg-apple-gray rounded-2xl p-6 border border-black/5 space-y-4">
+                        <p id="result-title" class="text-xl font-bold text-apple-dark"></p>
+                        <p id="result-description" class="text-apple-text font-medium text-sm leading-relaxed"></p>
+                    </div>
+
+                    <div
+                        class="pt-6 border-t border-black/5 flex flex-col sm:flex-row items-center justify-between gap-6">
+                        <div class="text-left">
+                            <p class="text-xs font-bold text-apple-text uppercase tracking-wider">Next Step</p>
+                            <p class="text-sm font-semibold text-apple-dark">Book a custom 1-on-1 diagnostic call</p>
+                        </div>
+                        <a href="#contact" onclick="scrollAndPreFillProfile()"
+                            class="px-6 py-3 bg-apple-blue text-white text-sm font-semibold rounded-full hover:bg-[#0077ED] transition-colors shadow-sm whitespace-nowrap">
+                            Schedule Diagnostic Call
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Impact -->
+    <section id="impact" class="py-24 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold tracking-tighter text-apple-dark">The Impact.</h2>
+                <p class="mt-4 text-xl text-apple-text font-medium">Stories from our Pune community.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Card 1 -->
+                <div
+                    class="bg-apple-gray rounded-[2rem] p-10 reveal hover:scale-[1.02] transition-transform duration-300 flex flex-col justify-between">
+                    <p class="text-2xl font-medium tracking-tight leading-snug text-apple-dark mb-8">
+                        "The shift from rote memorization to actual conceptual understanding was immediate. My daughter
+                        doesn't just solve math problems now; she understands the architecture behind them."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&h=120&q=80"
+                            alt="Priya K." class="w-12 h-12 rounded-full object-cover border border-gray-200 shadow-sm">
+                        <div>
+                            <p class="font-bold text-apple-dark">Priya K.</p>
+                            <p class="text-apple-text text-sm">Parent, Kalyani Nagar</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-apple-gray rounded-[2rem] p-10 reveal hover:scale-[1.02] transition-transform duration-300 flex flex-col justify-between"
+                    style="transition-delay: 100ms;">
+                    <p class="text-2xl font-medium tracking-tight leading-snug text-apple-dark mb-8">
+                        "As a software developer, I thought my logical skills were sharp. The advanced chess strategy
+                        combined with lateral thinking exercises completely rewired how I approach debugging."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80"
+                            alt="Rohan D." class="w-12 h-12 rounded-full object-cover border border-gray-200 shadow-sm">
+                        <div>
+                            <p class="font-bold text-apple-dark">Rohan D.</p>
+                            <p class="text-apple-text text-sm">Tech Professional, Hinjewadi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Contact / Footer Section -->
+    <section id="contact" class="bg-[#1D1D1F] text-white pt-32 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+
+                <div class="reveal">
+                    <h2 class="text-5xl md:text-7xl font-bold tracking-tighter mb-6">Start your <br>journey.</h2>
+                    <p class="text-gray-400 text-xl font-medium mb-12 max-w-md">
+                        Based in Pune. Available for in-person studio sessions and highly focused online cohorts.
+                    </p>
+
+                    <div class="space-y-8">
+                        <a href="tel:+919876543210" class="flex items-center group">
+                            <div
+                                class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center mr-6 group-hover:bg-apple-blue transition-colors duration-300">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 font-medium">Call us</p>
+                                <p class="text-2xl font-semibold tracking-tight">+91 98765 43210</p>
+                            </div>
+                        </a>
+
+                        <a href="https://wa.me/919876543210" target="_blank" class="flex items-center group">
+                            <div
+                                class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center mr-6 group-hover:bg-[#25D366] transition-colors duration-300">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12.031 21c-1.566 0-3.097-.406-4.444-1.176l-4.945 1.296 1.319-4.819a8.975 8.975 0 01-1.28-4.636C2.68 6.7 6.866 2.5 12.032 2.5c5.165 0 9.351 4.201 9.351 9.366s-4.186 9.366-9.352 9.366l-.001-.232zM12.03 4C7.697 4 4.18 7.525 4.18 11.866c0 1.386.36 2.738 1.045 3.931l-.79 2.887 2.956-.776a7.483 7.483 0 004.638 1.558c4.332 0 7.848-3.525 7.848-7.866S16.362 4 12.03 4zm3.999 10.384c-.219-.11-1.294-.639-1.494-.712-.2-.073-.346-.11-.493.11-.146.22-.564.712-.692.858-.128.146-.256.165-.475.055-.219-.11-.925-.342-1.761-1.09-.652-.582-1.092-1.303-1.22-1.523-.128-.22-.014-.339.096-.449.099-.099.219-.256.329-.384.11-.128.146-.22.22-.366.073-.146.037-.275-.018-.384-.055-.11-.493-1.189-.676-1.628-.18-.426-.362-.369-.493-.375-.126-.006-.271-.006-.418-.006s-.384.055-.585.275c-.2.22-.767.75-.767 1.83 0 1.08.786 2.124.896 2.27.11.146 1.547 2.363 3.748 3.315 2.201.952 2.201.639 2.604.585.403-.055 1.294-.529 1.477-1.04.183-.512.183-.952.128-1.04-.055-.088-.2-.143-.418-.252z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 font-medium">WhatsApp</p>
+                                <p class="text-2xl font-semibold tracking-tight">Message Studio</p>
+                            </div>
+                        </a>
+
+                        <a href="mailto:hello@learntothink.in" class="flex items-center group">
+                            <div
+                                class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center mr-6 group-hover:bg-white group-hover:text-black transition-colors duration-300">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 font-medium">Email</p>
+                                <p class="text-xl font-semibold tracking-tight">hello@learntothink.in</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Registration Form -->
+                <div class="bg-white/5 border border-white/10 rounded-[2rem] p-8 md:p-12 backdrop-blur-xl reveal"
+                    style="transition-delay: 200ms;">
+                    <h3 class="text-2xl font-bold mb-8">Request a Trial Session</h3>
+                    <form onsubmit="event.preventDefault(); alert('Request sent! We will contact you shortly.');"
+                        class="space-y-6">
+                        <div>
+                            <input type="text" required
+                                class="w-full bg-transparent border-b border-gray-600 px-0 py-3 text-white placeholder-gray-500 focus:border-apple-blue focus:ring-0 outline-none transition-colors text-lg font-medium"
+                                placeholder="Student / Parent Name">
+                        </div>
+                        <div>
+                            <input type="tel" required
+                                class="w-full bg-transparent border-b border-gray-600 px-0 py-3 text-white placeholder-gray-500 focus:border-apple-blue focus:ring-0 outline-none transition-colors text-lg font-medium"
+                                placeholder="Phone Number (e.g. +91...)">
+                        </div>
+                        <div>
+                            <select
+                                class="w-full bg-transparent border-b border-gray-600 px-0 py-3 text-gray-300 focus:border-apple-blue focus:ring-0 outline-none transition-colors text-lg font-medium appearance-none">
+                                <option value="" disabled selected>Select Primary Interest</option>
+                                <option class="bg-gray-900 text-white" value="chess">Advanced Chess</option>
+                                <option class="bg-gray-900 text-white" value="math">Competitive Mathematics</option>
+                                <option class="bg-gray-900 text-white" value="science">Conceptual Science</option>
+                                <option class="bg-gray-900 text-white" value="creativity">Creative Thinking</option>
+                                <option class="bg-gray-900 text-white" value="all">Holistic Curriculum</option>
+                            </select>
+                        </div>
+                        <button type="submit"
+                            class="w-full py-4 mt-4 bg-white text-apple-dark font-bold rounded-full hover:bg-gray-200 transition-colors shadow-lg text-lg">
+                            Submit Request
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div
+                class="mt-32 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center text-gray-500 text-xs font-medium">
+                <p class="mb-4 md:mb-0">&copy; 2026 Learn to Think. Pune, Maharashtra.</p>
+                <div class="space-x-6">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Mobile Menu Logic
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const nav = document.querySelector('nav');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            if (!menu.classList.contains('hidden')) {
+                nav.classList.add('bg-white');
+            } else {
+                if (window.scrollY < 10) nav.classList.remove('bg-white');
+            }
+        });
+
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Intersection Observer for fluid reveals
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const revealOnScroll = new IntersectionObserver(function (entries, observer) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target);
+            });
+        }, revealOptions);
+
+        revealElements.forEach(el => {
+            revealOnScroll.observe(el);
+        });
+
+        // --- Cognitive Profiler Logic ---
+        let profileAnswers = { 1: '', 2: '', 3: '' };
+
+        function selectProfileOption(questionNum, option) {
+            profileAnswers[questionNum] = option;
+            const nextStep = questionNum + 1;
+
+            // Progress Bar update
+            const progress = document.getElementById('profiler-progress');
+            progress.style.width = (questionNum / 3 * 100) + '%';
+
+            // Transition step view
+            document.getElementById(`step-${questionNum}`).classList.add('hidden');
+            if (nextStep <= 3) {
+                document.getElementById(`step-${nextStep}`).classList.remove('hidden');
+            } else {
+                calculateProfileResult();
+            }
+        }
+
+        function calculateProfileResult() {
+            const progress = document.getElementById('profiler-progress');
+            progress.style.width = '100%';
+
+            const rTitle = document.getElementById('result-title');
+            const rDesc = document.getElementById('result-description');
+
+            // Determine result profile archetype based on patterns
+            const answers = Object.values(profileAnswers).join('');
+
+            let title = '';
+            let description = '';
+
+            if (answers.includes('C')) {
+                title = 'Analytical Thinker (First-Principles Focus)';
+                description = 'Your child demonstrates a natural curiosity and tries to solve problems logically rather than memorizing steps. However, they can unlock significantly greater speed, visualization range, and strategic focus by participating in advanced chess masterclass sessions and competitive olympiad math problem sets.';
+            } else if (answers.includes('A')) {
+                title = 'Formula-Centric Thinker (Rote Pattern Habit)';
+                description = 'Your child relies heavily on memorized patterns and templates. While useful for basic tests, this habit creates stress when facing unseen or non-standard exam problems. Our strategic chess training and first-principles math curriculum will help transition them from template matching to independent logical derivation.';
+            } else {
+                title = 'Intuitive Thinker (Conceptual Foundation Needed)';
+                description = 'Your child approaches problems using instinct and intuition. They can benefit greatly from structured calculation methods, active proof derivation, and scientific observation. We recommend a balanced curriculum focusing on both Chess calculation and Conceptual Science.';
+            }
+
+            rTitle.innerText = title;
+            rDesc.innerText = description;
+
+            document.getElementById('step-result').classList.remove('hidden');
+        }
+
+        function scrollAndPreFillProfile() {
+            // Smooth scroll to contact form
+            const target = document.querySelector('#contact');
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+
+            // Pre-fill select primary interest based on result
+            const selectElement = document.querySelector('#contact select');
+            if (selectElement) {
+                const titleText = document.getElementById('result-title').innerText;
+                if (titleText.includes('Analytical')) {
+                    selectElement.value = 'all';
+                } else if (titleText.includes('Formula')) {
+                    selectElement.value = 'math';
+                } else {
+                    selectElement.value = 'chess';
+                }
+            }
+        }
+    </script>
+</body>
+
+</html>
