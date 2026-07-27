@@ -702,35 +702,49 @@
                 <!-- Registration Form -->
                 <div class="bg-white/5 border border-white/10 rounded-[2rem] p-8 md:p-12 backdrop-blur-xl reveal"
                     style="transition-delay: 200ms;">
-                    <h3 class="text-2xl font-bold mb-8">Request a Trial Session</h3>
-                    <form onsubmit="event.preventDefault(); alert('Request sent! We will contact you shortly.');"
-                        class="space-y-6">
-                        <div>
-                            <input type="text" required
-                                class="w-full bg-transparent border-b border-gray-600 px-0 py-3 text-white placeholder-gray-500 focus:border-apple-blue focus:ring-0 outline-none transition-colors text-lg font-medium"
-                                placeholder="Student / Parent Name">
+                    <div id="form-container" class="transition-all duration-300">
+                        <h3 class="text-2xl font-bold mb-8">Request a Trial Session</h3>
+                        <form id="contact-form" class="space-y-6">
+                            <div>
+                                <input type="text" name="student_name" required
+                                    class="w-full bg-transparent border-b border-gray-600 px-0 py-3 text-white placeholder-gray-500 focus:border-apple-blue focus:ring-0 outline-none transition-colors text-lg font-medium"
+                                    placeholder="Student / Parent Name">
+                            </div>
+                            <div>
+                                <input type="tel" name="phone_number" required
+                                    class="w-full bg-transparent border-b border-gray-600 px-0 py-3 text-white placeholder-gray-500 focus:border-apple-blue focus:ring-0 outline-none transition-colors text-lg font-medium"
+                                    placeholder="Phone Number (e.g. +91...)">
+                            </div>
+                            <div>
+                                <select name="interest"
+                                    class="w-full bg-transparent border-b border-gray-600 px-0 py-3 text-gray-300 focus:border-apple-blue focus:ring-0 outline-none transition-colors text-lg font-medium appearance-none">
+                                    <option value="" disabled selected>Select Primary Interest</option>
+                                    <option class="bg-gray-900 text-white" value="chess">Advanced Chess</option>
+                                    <option class="bg-gray-900 text-white" value="math">Competitive Mathematics</option>
+                                    <option class="bg-gray-900 text-white" value="science">Conceptual Science</option>
+                                    <option class="bg-gray-900 text-white" value="creativity">Creative Thinking</option>
+                                    <option class="bg-gray-900 text-white" value="all">Holistic Curriculum</option>
+                                </select>
+                            </div>
+                            <button type="submit"
+                                class="w-full py-4 mt-4 bg-white text-apple-dark font-bold rounded-full hover:bg-gray-200 transition-colors shadow-lg text-lg">
+                                Submit Request
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Success Message (Hidden by default) -->
+                    <div id="success-container" class="hidden opacity-0 transition-all duration-500 flex flex-col items-center justify-center text-center py-12">
+                        <div class="w-16 h-16 bg-apple-blue/10 text-apple-blue rounded-full flex items-center justify-center mb-6">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                            </svg>
                         </div>
-                        <div>
-                            <input type="tel" required
-                                class="w-full bg-transparent border-b border-gray-600 px-0 py-3 text-white placeholder-gray-500 focus:border-apple-blue focus:ring-0 outline-none transition-colors text-lg font-medium"
-                                placeholder="Phone Number (e.g. +91...)">
-                        </div>
-                        <div>
-                            <select
-                                class="w-full bg-transparent border-b border-gray-600 px-0 py-3 text-gray-300 focus:border-apple-blue focus:ring-0 outline-none transition-colors text-lg font-medium appearance-none">
-                                <option value="" disabled selected>Select Primary Interest</option>
-                                <option class="bg-gray-900 text-white" value="chess">Advanced Chess</option>
-                                <option class="bg-gray-900 text-white" value="math">Competitive Mathematics</option>
-                                <option class="bg-gray-900 text-white" value="science">Conceptual Science</option>
-                                <option class="bg-gray-900 text-white" value="creativity">Creative Thinking</option>
-                                <option class="bg-gray-900 text-white" value="all">Holistic Curriculum</option>
-                            </select>
-                        </div>
-                        <button type="submit"
-                            class="w-full py-4 mt-4 bg-white text-apple-dark font-bold rounded-full hover:bg-gray-200 transition-colors shadow-lg text-lg">
-                            Submit Request
-                        </button>
-                    </form>
+                        <h3 class="text-3xl font-bold tracking-tight text-white mb-3">Request Sent!</h3>
+                        <p class="text-gray-400 text-lg max-w-sm leading-relaxed">
+                            Thank you! We will contact you shortly to schedule your trial session.
+                        </p>
+                    </div>
                 </div>
 
             </div>
@@ -745,6 +759,9 @@
             </div>
         </div>
     </section>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
     <script>
         // Mobile Menu Logic
@@ -856,6 +873,57 @@
                 }
             }
         }
+
+        // Initialize EmailJS
+        (function() {
+            emailjs.init({
+                publicKey: "5TBAJG6Tdp121_Uw9",
+            });
+        })();
+
+        // Form Submit Handler
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const btn = this.querySelector('button[type="submit"]');
+            const originalText = btn.innerText;
+            btn.innerText = 'Sending...';
+            btn.disabled = true;
+
+            // Prepare template parameters with formatted submission time
+            const templateParams = {
+                student_name: this.student_name.value,
+                phone_number: this.phone_number.value,
+                interest: this.interest.options[this.interest.selectedIndex].text,
+                time: new Date().toLocaleString('en-IN', { 
+                    dateStyle: 'medium', 
+                    timeStyle: 'short' 
+                })
+            };
+
+            emailjs.send('service_0ks5u9r', 'template_naziqju', templateParams)
+                .then(() => {
+                    const formContainer = document.getElementById('form-container');
+                    const successContainer = document.getElementById('success-container');
+                    
+                    formContainer.classList.add('opacity-0');
+                    setTimeout(() => {
+                        formContainer.classList.add('hidden');
+                        successContainer.classList.remove('hidden');
+                        setTimeout(() => {
+                            successContainer.classList.remove('opacity-0');
+                            successContainer.classList.add('opacity-100');
+                        }, 50);
+                    }, 300);
+                    this.reset();
+                }, (error) => {
+                    alert('Failed to send request. Please try again. Error: ' + JSON.stringify(error));
+                })
+                .finally(() => {
+                    btn.innerText = originalText;
+                    btn.disabled = false;
+                });
+        });
     </script>
 </body>
 
